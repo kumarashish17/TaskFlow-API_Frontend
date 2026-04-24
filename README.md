@@ -4,6 +4,13 @@ A modern full-stack task management web application built with Next.js, featurin
 
 ---
 
+## 🌐 Live Demo
+
+* 🔗 Frontend: https://task-flow-api-frontend.vercel.app/
+* 🔗 Backend API: https://taskflow-api-b8d2.onrender.com
+
+---
+
 ## 🔥 Features
 
 * User Signup & Login
@@ -50,7 +57,7 @@ A modern full-stack task management web application built with Next.js, featurin
 
 ## ⚙️ Environment Variables
 
-
+Create `.env.local`:
 
 NEXT_PUBLIC_API_URL=https://taskflow-api-b8d2.onrender.com/api
 
@@ -75,8 +82,8 @@ http://localhost:3000
 ## 🌍 Deployment
 
 * Frontend deployed on Vercel
-* Backend deployed on Render:
-  https://taskflow-api-b8d2.onrender.com
+* Backend deployed on Render
+* Database hosted on MongoDB Atlas
 
 ---
 
@@ -85,7 +92,7 @@ http://localhost:3000
 * Clean architecture with API abstraction
 * Secure authentication handling
 * Scalable folder structure
-* Real-world project structure
+* Real-world full-stack implementation
 
 ---
 
